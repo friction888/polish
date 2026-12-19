@@ -23,6 +23,7 @@ rfd.workspace = true
 [dev-dependencies]
 polish-dsp = { workspace = true, features = ["params", "test-support"] }
 hound.workspace = true
+nice-assert-no-alloc = "1.0.0"
 
 [features]
 default = ["assert_process_allocs"]
