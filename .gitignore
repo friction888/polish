@@ -1,0 +1,5 @@
+/target
+*.exe
+.claude/
+font-mockup/
+reviews/

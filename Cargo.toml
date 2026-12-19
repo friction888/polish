@@ -1,0 +1,42 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "plugins/*", "polish-cli", "xtask"]
+
+[workspace.package]
+edition = "2024"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/friction888/polish"
+version = "0.2.0"
+
+# One version for every crate, so an upgrade is one line here.
+[workspace.dependencies]
+nice-plug = "=0.4.2"
+nice-plug-egui = "=0.6.0"
+egui = { version = "0.37", features = ["default_fonts"] }
+polish-dsp = { path = "crates/dsp" }
+polish-ui = { path = "crates/ui" }
+atomic_float = "1.1"
+rtrb = "0.4.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+directories = "6"
+rfd = "0.17"
+hound = "3.5"
+realfft = "3.5"
+fft-convolver = "=0.4.0"
+num-complex = "0.4"
+ebur128 = "=0.1.11"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+strip = "symbols"
+
+# Fixes an NVIDIA + Wayland crash in baseview's EGL setup; see vendor/baseview/POLISH_PATCH.md
+# nice-plug passes the VST3 host context on (Polish Pitch asks REAPER for its track); see vendor/nice-plug/POLISH_PATCH.md
+[patch.crates-io]
+baseview = { path = "vendor/baseview" }
+nice-plug = { path = "vendor/nice-plug" }

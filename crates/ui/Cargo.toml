@@ -1,0 +1,25 @@
+[package]
+name = "polish-ui"
+description = "The Polish family's look: theme, fonts, knobs and other shared egui controls"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+egui.workspace = true
+nice-plug.workspace = true
+nice-plug-egui.workspace = true
+polish-dsp.workspace = true
+atomic_float.workspace = true
+rtrb.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+directories.workspace = true
+rfd.workspace = true
+
+
+[target.'cfg(target_os = "linux")'.dependencies]
+# Same version baseview uses; RandR finds the primary monitor.
+x11rb = { version = "0.13.2", features = ["randr"] }

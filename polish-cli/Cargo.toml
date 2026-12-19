@@ -1,0 +1,24 @@
+[package]
+name = "polish-cli"
+description = "Offline tools for Polish: Matchering-faithful mastering of WAV files"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "polish-match"
+path = "src/main.rs"
+
+[dependencies]
+polish-dsp.workspace = true
+hound.workspace = true
+serde_json.workspace = true
+
+[[bin]]
+name = "polish-measure"
+path = "src/measure.rs"
+
+[[bin]]
+name = "polish-features"
+path = "src/features.rs"

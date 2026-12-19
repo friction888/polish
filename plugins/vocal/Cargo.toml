@@ -1,0 +1,26 @@
+[package]
+name = "polish-vocal"
+description = "Vocal strip: clean-up, tone, dynamics and space for a raw vocal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+# `lib` is needed for the standalone binary
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+nice-plug = { workspace = true, features = ["standalone", "unsafe_flush_denormals"] }
+nice-plug-egui.workspace = true
+egui.workspace = true
+polish-dsp = { workspace = true, features = ["params"] }
+polish-ui.workspace = true
+rtrb.workspace = true
+atomic_float.workspace = true
+realfft.workspace = true
+
+[features]
+default = ["assert_process_allocs"]
+assert_process_allocs = ["nice-plug/assert_process_allocs"]

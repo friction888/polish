@@ -1,0 +1,30 @@
+[package]
+name = "polish-mastering"
+description = "Mastering plugin with reference matching"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+# `lib` is needed for the standalone binary
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+nice-plug = { workspace = true, features = ["standalone", "unsafe_flush_denormals"] }
+nice-plug-egui.workspace = true
+egui.workspace = true
+polish-dsp = { workspace = true, features = ["reference-library"] }
+polish-ui.workspace = true
+rtrb.workspace = true
+atomic_float.workspace = true
+rfd.workspace = true
+serde.workspace = true
+hound.workspace = true
+flacenc = "=0.5.1"
+
+[features]
+default = ["assert_process_allocs"]
+assert_process_allocs = ["nice-plug/assert_process_allocs"]
+

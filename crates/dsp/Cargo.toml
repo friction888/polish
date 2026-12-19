@@ -1,0 +1,34 @@
+[package]
+name = "polish-dsp"
+description = "Polish's signal processing, independent of the plugin framework"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+ebur128.workspace = true
+num-complex.workspace = true
+realfft.workspace = true
+rubato = "=5.0.1"
+serde.workspace = true
+fft-convolver.workspace = true
+# Reading impulse-response WAVs (Distortion's and Rig's cabinet IRs).
+hound.workspace = true
+# Only for plugins: derives nice-plug's `Enum` on choices that are plugin parameters (e.g. reverb::Space).
+nice-plug = { workspace = true, optional = true }
+# Only for the reference library (Mastering and Analyzer): decoding, the data folder, JSON entries.
+symphonia = { version = "=0.6.1", features = ["all-codecs", "all-formats"], optional = true }
+directories = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+
+[features]
+params = ["dep:nice-plug"]
+# Test tones and measurements for the plugins' tests (`polish_dsp::test_signals`).
+test-support = []
+reference-library = ["dep:symphonia", "dep:directories", "dep:serde_json"]
+
+[dev-dependencies]
+serde_json.workspace = true
+hound.workspace = true

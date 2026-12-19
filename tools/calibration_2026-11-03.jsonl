@@ -1,0 +1,14 @@
+{"genre": "Acoustic", "songs": 10, "band_offsets_db": [-15.5, 3.0, 4.0, 0.0, -7.5, -13.0], "tunnel_db": 4.0, "low_crest_db": [12, 13], "side_to_mid_db": -9, "integrated_lufs": -12.3, "crest_db": 12.6}
+{"genre": "Alternative rock", "songs": 10, "band_offsets_db": [-7.5, 4.5, -0.5, 0.0, -4.5, -13.5], "tunnel_db": 3.5, "low_crest_db": [11, 14], "side_to_mid_db": -6, "integrated_lufs": -8.8, "crest_db": 11.7}
+{"genre": "Country", "songs": 10, "band_offsets_db": [-25.0, -3.0, 4.0, 0.0, -6.5, -17.5], "tunnel_db": 4.0, "low_crest_db": [12, 15], "side_to_mid_db": -8, "integrated_lufs": -13.2, "crest_db": 13.9}
+{"genre": "Electronic", "songs": 10, "band_offsets_db": [-2.0, 5.5, 3.0, 0.0, -5.0, -12.0], "tunnel_db": 4.0, "low_crest_db": [12, 13], "side_to_mid_db": -6, "integrated_lufs": -9.3, "crest_db": 11.3}
+{"genre": "Folk rock", "songs": 10, "band_offsets_db": [-12.0, 2.0, 4.0, 0.0, -7.0, -14.5], "tunnel_db": 4.0, "low_crest_db": [12, 14], "side_to_mid_db": -11, "integrated_lufs": -9.9, "crest_db": 12.0}
+{"genre": "Grunge", "songs": 10, "band_offsets_db": [-8.0, 3.0, 1.0, 0.0, -1.5, -15.0], "tunnel_db": 4.0, "low_crest_db": [11, 14], "side_to_mid_db": -9, "integrated_lufs": -8.2, "crest_db": 11.4}
+{"genre": "Hip-hop", "songs": 10, "band_offsets_db": [-6.5, 8.0, 3.5, 0.0, -6.0, -12.0], "tunnel_db": 4.0, "low_crest_db": [13, 14], "side_to_mid_db": -7, "integrated_lufs": -11.8, "crest_db": 12.3}
+{"genre": "Indie pop", "songs": 10, "band_offsets_db": [-10.0, 2.0, 5.5, 0.0, -4.5, -24.5], "tunnel_db": 4.0, "low_crest_db": [12, 13], "side_to_mid_db": -8, "integrated_lufs": -12.9, "crest_db": 13.5}
+{"genre": "Indie rock", "songs": 10, "band_offsets_db": [-9.5, 6.5, 1.5, 0.0, -6.0, -14.0], "tunnel_db": 4.0, "low_crest_db": [11, 14], "side_to_mid_db": -5, "integrated_lufs": -12.1, "crest_db": 12.9}
+{"genre": "Jazz", "songs": 10, "band_offsets_db": [0.0, 8.5, 6.5, 0.0, -4.5, -10.5], "tunnel_db": 4.0, "low_crest_db": [11, 13], "side_to_mid_db": -8, "integrated_lufs": -10.8, "crest_db": 11.7}
+{"genre": "Metal", "songs": 10, "band_offsets_db": [-1.0, 6.5, 4.5, 0.0, 0.5, -9.5], "tunnel_db": 3.5, "low_crest_db": [11, 13], "side_to_mid_db": -5, "integrated_lufs": -8.6, "crest_db": 11.0}
+{"genre": "Pop", "songs": 10, "band_offsets_db": [0.5, 6.0, 3.0, 0.0, -6.0, -12.5], "tunnel_db": 4.0, "low_crest_db": [13, 14], "side_to_mid_db": -11, "integrated_lufs": -15.0, "crest_db": 13.6}
+{"genre": "Rock", "songs": 10, "band_offsets_db": [-12.0, 3.5, 2.0, 0.0, -5.5, -13.0], "tunnel_db": 4.0, "low_crest_db": [13, 14], "side_to_mid_db": -6, "integrated_lufs": -10.0, "crest_db": 12.8}
+{"genre": "Singer-songwriter", "songs": 10, "band_offsets_db": [-18.0, -4.0, 3.0, 0.0, -9.0, -17.0], "tunnel_db": 4.0, "low_crest_db": [13, 14], "side_to_mid_db": -13, "integrated_lufs": -12.1, "crest_db": 13.9}
